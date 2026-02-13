@@ -1,0 +1,34 @@
+{
+    "channels": [
+        {
+            "name": "슈카월드",
+            "handle": "@syukaworld",
+            "url": "https://www.youtube.com/@syukaworld",
+            "category": "경제/시사"
+        },
+        {
+            "name": "멘토리",
+            "handle": "@-mentory",
+            "url": "https://www.youtube.com/@-mentory",
+            "category": "재테크/투자"
+        },
+        {
+            "name": "짠부리",
+            "handle": "@zzanboo",
+            "url": "https://www.youtube.com/@zzanboo",
+            "category": "절약/재테크"
+        },
+        {
+            "name": "시골쥐",
+            "handle": "@countrysidemouse",
+            "url": "https://www.youtube.com/@countrysidemouse",
+            "category": "경제/생활경제"
+        },
+        {
+            "name": "뿅글",
+            "handle": "@bbyonggeul",
+            "url": "https://www.youtube.com/@bbyonggeul",
+            "category": "경제/재테크"
+        }
+    ]
+}

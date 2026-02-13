@@ -1,0 +1,28 @@
+{
+    "schedule": {
+        "hour": 8,
+        "minute": 0,
+        "timezone": "Asia/Seoul"
+    },
+    "target_audience": {
+        "age_range": "20~30대",
+        "gender": "여성",
+        "description": "20~30대 여성을 타겟으로 한 경제 꿀팁 콘텐츠"
+    },
+    "video_filter": {
+        "max_age_hours": 24,
+        "min_duration_seconds": 60,
+        "preferred_languages": [
+            "ko",
+            "en"
+        ]
+    },
+    "output": {
+        "directory": "output",
+        "filename_format": "{date}_경제꿀팁.md"
+    },
+    "notebooklm": {
+        "notebook_url": "",
+        "notebook_id": ""
+    }
+}
